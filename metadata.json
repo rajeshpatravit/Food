@@ -1,0 +1,6 @@
+{
+  "name": "PantryChef",
+  "description": "A smart, responsive web app that generates creative recipe suggestions using the Gemini API based on ingredients you already have in your pantry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
